@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "🚀 Projeto MarketVeiculos pronto para deploy"
+git branch -M main
+git remote add origin https://github.com/SEU_USUARIO/marketveiculos.git
+git push -u origin main
